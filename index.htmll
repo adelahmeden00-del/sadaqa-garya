@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>صدقة جارية</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Amiri", serif;
+      background: linear-gradient(270deg, #2e026d, #0f172a, #1e3a8a);
+      background-size: 600% 600%;
+      animation: gradient 15s ease infinite;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+
+    @keyframes gradient {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+
+    h1 {
+      font-size: 28px;
+      margin-bottom: 30px;
+      text-shadow: 0 0 10px #facc15, 0 0 20px #fbbf24;
+      color: #fde047;
+    }
+
+    .tasbeeh-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 40px;
+    }
+
+    .tasbeeh {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      padding: 20px 30px;
+      font-size: 20px;
+      box-shadow: 0 0 15px rgba(250, 204, 21, 0.8);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .tasbeeh:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 25px rgba(250, 204, 21, 1);
+    }
+
+    .sura {
+      background: rgba(0, 0, 0, 0.4);
+      border-radius: 20px;
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 700px;
+      line-height: 2;
+      font-size: 20px;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+    }
+
+    .sura h2 {
+      color: #facc15;
+      margin-bottom: 15px;
+    }
+  </style>
+</head>
+<body>
+  <h1>صدقة جارية على روح والدة صديقي حازم مؤمن محمد سمير</h1>
+
+  <div class="tasbeeh-container">
+    <div class="tasbeeh">الله أكبر</div>
+    <div class="tasbeeh">الحمد لله</div>
+    <div class="tasbeeh">سبحان الله</div>
+    <div class="tasbeeh">لا إله إلا الله</div>
+    <div class="tasbeeh">أستغفر الله</div>
+    <div class="tasbeeh">سبحان الله وبحمده</div>
+    <div class="tasbeeh">سبحان الله العظيم</div>
+  </div>
+
+  <div class="sura">
+    <h2>سورة الإخلاص</h2>
+    <p>
+      بسم الله الرحمن الرحيم<br>
+      قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ
+    </p>
+  </div>
+
+  <div class="sura">
+    <h2>سورة الفلق</h2>
+    <p>
+      بسم الله الرحمن الرحيم<br>
+      قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۝ مِن شَرِّ مَا خَلَقَ ۝ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ۝ وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ۝ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ
+    </p>
+  </div>
+
+  <div class="sura">
+    <h2>سورة الناس</h2>
+    <p>
+      بسم الله الرحمن الرحيم<br>
+      قُلْ أَعُوذُ بِرَبِّ النَّاسِ ۝ مَلِكِ النَّاسِ ۝ إِلَٰهِ النَّاسِ ۝ مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ۝ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ۝ مِنَ الْجِنَّةِ وَالنَّاسِ
+    </p>
+  </div>
+</body>
+      </html>
